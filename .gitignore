@@ -4,3 +4,4 @@ build*/
 *.mod
 *.a
 *.exe
+.hermes/
