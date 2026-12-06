@@ -156,4 +156,4 @@ tests/fixtures/        golden payload, frame and schema, written by the referenc
 
 ## License
 
-MIT. See `LICENSE`.
+Apache License 2.0. See `LICENSE` and `NOTICE`.
